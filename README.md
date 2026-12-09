@@ -52,22 +52,6 @@ I build **Flutter apps** and **LLM-powered backends**, and do applied **computer
       <a href="https://github.com/mathyc0de/FinancaSync"><img src="https://img.shields.io/github/last-commit/mathyc0de/FinancaSync?style=for-the-badge&label=repo&color=ff7a4d" alt="FinancaSync repository"/></a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧾 Market Invoices</h3>
-      Flutter app for non-fiscal invoices in produce and poultry retail, built for a real client, with on-device SQLite.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/><br/><br/>
-      <a href="https://github.com/mathyc0de/market-invoices-app"><img src="https://img.shields.io/github/stars/mathyc0de/market-invoices-app?style=for-the-badge&label=stars&color=ff7a4d" alt="Market Invoices repository"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 Flutter intro mini-course</h3>
-      Introductory Flutter mini-course I taught at SAICC XVI (FURG).<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Teaching-5ccbba?style=flat-square"/><br/><br/>
-      <a href="https://github.com/mathyc0de/flutter_intro"><img src="https://img.shields.io/github/stars/mathyc0de/flutter_intro?style=for-the-badge&label=stars&color=ff7a4d" alt="flutter_intro repository"/></a>
-    </td>
-  </tr>
 </table>
 
 <details>
