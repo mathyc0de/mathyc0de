@@ -11,7 +11,9 @@
   <a href="https://mathyc0de.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff7a4d?style=for-the-badge&logo=astro&logoColor=0e0d0c" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/matheuspsilveira/"><img src="https://img.shields.io/badge/in%20%C2%B7%20LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://www.kaggle.com/matheuspsilveira/"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-  <br/>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=mathyc0de&label=profile%20views&color=ff7a4d&style=flat" alt="Profile views"/>
   <img src="https://img.shields.io/badge/status-open%20to%20opportunities-5ccbba?style=flat" alt="Open to opportunities"/>
 </p>
