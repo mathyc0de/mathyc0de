@@ -4,14 +4,11 @@
 </p>
 
 <p align="center">
-  <a href="https://mathyc0de.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=FF7A4D&center=true&vCenter=true&width=620&lines=Flutter+apps+in+production+%C2%B7+Google+Play;LLM+backends+%C2%B7+NestJS+%2B+agents;Computer+vision+research+%40+FURG;YOLO26+%2B+ByteTrack+%E2%86%92+per-specimen+data" alt="Flutter apps in production · LLM backends · Computer vision research"/>
-  </a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=FF7A4D&center=true&vCenter=true&width=620&lines=Computer+Engineer+Student+%40+FURG;AI+%2F+ML+Engineer;Computer+Vision+Research+%40+FURG" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
   <a href="https://mathyc0de.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff7a4d?style=for-the-badge&logo=astro&logoColor=0e0d0c" alt="Portfolio"/></a>
-  <a href="https://mathyc0de.github.io/portfolio/cv/matheus-silveira-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-5ccbba?style=for-the-badge&logo=readdotcv&logoColor=0e0d0c" alt="Download CV"/></a>
   <a href="https://www.linkedin.com/in/matheuspsilveira/"><img src="https://img.shields.io/badge/in%20%C2%B7%20LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://www.kaggle.com/matheuspsilveira/"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <br/>
