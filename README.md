@@ -107,14 +107,6 @@ flowchart LR
 ## 📊 GitHub metrics
 
 <p align="center">
-  <img src="metrics/overview.svg" alt="GitHub activity overview and contribution calendar"/>
-</p>
-
-<p align="center">
-  <img src="metrics/languages.svg" alt="Most used languages, private repositories included"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=mathyc0de&hide_border=true&border_radius=10&background=0E0D0C&ring=FF7A4D&fire=FF7A4D&currStreakNum=F4F0EA&currStreakLabel=FF7A4D&sideNums=F4F0EA&sideLabels=A8A096&dates=A8A096&stroke=2C2824" alt="Contribution streak"/>
 </p>
 
