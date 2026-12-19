@@ -28,7 +28,7 @@ I build **Flutter apps** and **LLM-powered backends**, and do applied **computer
 
 **🔭 Right now**
 - **SophIA** · iTec FURG: backend for an AI-assisted medical education platform (NestJS, LLM agents, MongoDB)
-- **Fishery Video Monitoring** · FURG: modular CV pipeline, architecture presented at **MPU 2026**
+- **Fishery Video Monitoring** · FURG: modular CV pipeline
 
 ## 🚀 Featured work
 
